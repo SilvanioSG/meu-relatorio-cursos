@@ -1,4 +1,4 @@
-# 📚 Dashboard de Estudos e Desenvolvimento Profissional
+# Dashboard de Estudos e Desenvolvimento Profissional
 
 <p align="center">
   <img src="Executivo_sg_projetos.PNG" alt="Dashboard de Estudos" width="900">
@@ -26,7 +26,7 @@
 
 ---
 
-## 📖 Sobre
+## Sobre
 
 Este projeto reúne e organiza minha trajetória de estudos, cursos e certificações em um único ambiente web.
 
@@ -36,7 +36,7 @@ O objetivo é centralizar a gestão do conhecimento, facilitar o acompanhamento 
 
 ---
 
-## 🚀 Arquitetura
+## Arquitetura
 
 ```text
 Google Sheets
@@ -54,7 +54,7 @@ GitHub Pages
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 * Organização de cursos e certificações
 * Atualização automatizada da página HTML
@@ -78,17 +78,17 @@ GitHub Pages
 
 ---
 
-## 🔒 Acesso
+## Acesso
 
 Este projeto possui **acesso protegido**, pois contém informações pessoais relacionadas à minha formação e histórico de capacitação.
 
 **Aplicação Online:**
 
-👉 https://silvaniosg.github.io/Minha-Lista-de-Cursos/
+https://silvaniosg.github.io/Minha-Lista-de-Cursos/
 
 ---
 
-## 👨‍💼 Autor
+## Autor
 
 **Silvanio Góis**
 
